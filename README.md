@@ -1,5 +1,8 @@
 # Hobnobber
 
+> [!NOTE]
+> **The commit email and author lookup doesn't currently return anything.** GitHub removed commit details from its public events feed in October 2025, and Hobnobber relied on them. The public key check, activity hours and search links don't use that data.
+
 **Passive Git Metadata & Google Dork Correlation Engine**
 
 Hobnobber automates the pivot loop between public Git commit history and open-web search reconnaissance. It extracts unmasked commit emails, author identities, public SSH/GPG key indicators, and UTC activity windows from GitHub, cross-references Gravatar hashes, and generates targeted Google Dork pivots.
