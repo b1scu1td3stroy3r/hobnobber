@@ -13,7 +13,7 @@ Hobnobber automates the pivot loop between public Git commit history and open-we
 
 ## Quickstart
 
-    git clone [https://github.com/b1scu1td3stroy3r/hobnobber.git](https://github.com/b1scu1td3stroy3r/hobnobber.git)
+    git clone https://github.com/b1scu1td3stroy3r/hobnobber.git
     cd hobnobber
     pip install -r requirements.txt
 
